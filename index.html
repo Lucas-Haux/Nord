@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#202632">
+<meta name="description" content="Compare the original Obsidian Nord theme with Lucas Haux’s dark fork. See all 22 checkboxes, notes, code, callouts and the workspace in Obsidian.">
+<meta property="og:title" content="Nord for Obsidian · Before and after">
+<meta property="og:description" content="The same notes in two Nord themes, with distinct icons for in-progress and cancelled tasks.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://lucas-haux.github.io/Nord/media/social.png">
+<meta property="og:image:alt" content="Done, in progress and cancelled tasks in the original Obsidian Nord theme and Nord 2.3.1">
+<title>Nord for Obsidian · Before and after</title>
+<link rel="icon" type="image/svg+xml" href="mark.svg">
+<link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="media/fjord.webp" as="image">
+<link rel="stylesheet" href="site.css?v=2">
+<script defer src="site.js"></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" class="symbols" aria-hidden="true">
+<symbol id="i-check" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="4"/><path d="m7.8 12 3.1 3.1 5.6-6"/></symbol>
+<symbol id="i-type" viewBox="0 0 24 24"><path d="M2.5 6.7V4.5h13v2.2M9 4.5v15m-3 0h6m1-7.7v-1.6h8.5v1.6m-4.25-1.6v9.3m-2 0h4"/></symbol>
+<symbol id="i-code" viewBox="0 0 24 24"><path d="m7 7-5 5 5 5m10-10 5 5-5 5M14.5 4l-5 16"/></symbol>
+<symbol id="i-callout" viewBox="0 0 24 24"><path d="M6 3.5h12a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3H9L3 22V6.5a3 3 0 0 1 3-3ZM12 8v3.3m0 3.2v.1"/></symbol>
+<symbol id="i-ui" viewBox="0 0 24 24"><rect x="2.5" y="4" width="19" height="16" rx="2.5"/><path d="M3 9h18M9 9v10.5"/></symbol>
+<symbol id="i-expand" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6Q8.6 3.6 2 4.8v14Q8.6 17.6 12 20q3.4-2.4 10-1.2v-14Q15.4 3.6 12 6Zm0 0v14"/></symbol>
+<symbol id="i-pen" viewBox="0 0 24 24"><path d="m15.3 5.3 3.4 3.4m-2-4.8a2.4 2.4 0 0 1 3.4 3.4L7.7 19.7l-4.5 1.1 1.1-4.5Z"/></symbol>
+<symbol id="i-list" viewBox="0 0 24 24"><path d="M10 6h11M10 12h11M10 18h11M3 6l1 1 2-2m-3 7 1 1 2-2m-3 7 1 1 2-2"/></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2.5"/><path d="M15 5V4.6A1.6 1.6 0 0 0 13.4 3H5a2 2 0 0 0-2 2v8.4A1.6 1.6 0 0 0 4.6 15H5"/></symbol>
+<symbol id="i-link" viewBox="0 0 24 24"><path d="m9 15 6-6M10 6l1.6-1.6a5.7 5.7 0 0 1 8 8L18 14M6 10l-1.6 1.6a5.7 5.7 0 0 0 8 8L14 18"/></symbol>
+<symbol id="i-ok" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+<symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+<symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.4"/></symbol>
+<symbol id="i-issue" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.5" fill="currentColor" stroke="none"/></symbol>
+<symbol id="i-gh" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .5a11.8 11.8 0 0 0-3.73 22.99c.6.11.81-.25.81-.57v-2.24c-3.33.72-4.03-1.42-4.03-1.42-.54-1.38-1.33-1.75-1.33-1.75-1.09-.74.09-.73.09-.73 1.2.09 1.84 1.23 1.84 1.23 1.07 1.84 2.81 1.31 3.5 1 .11-.78.42-1.31.76-1.62-2.66-.3-5.47-1.33-5.47-5.92 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.11-3.17 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.65 1.65.24 2.87.12 3.17.77.84 1.23 1.91 1.23 3.22 0 4.6-2.81 5.61-5.49 5.91.43.37.82 1.1.82 2.23v3.31c0 .32.22.69.82.57A11.8 11.8 0 0 0 12 .5Z"/></symbol>
+</svg>
+<a href="#compare" class="skip">Skip to comparison</a>
+<header>
+  <div class="wrap head">
+    <a href="./" class="brand" aria-label="Nord home"><img src="mark.svg" width="35" height="28" alt="">Nord</a>
+    <nav aria-label="Main navigation">
+      <a href="#compare" aria-current="location">Compare</a>
+      <a href="#markers" class="nav-markers"><div><span>Task </span>markers</div></a>
+      <a href="#project">Project</a>
+    </nav>
+    <a class="gh" href="https://github.com/Lucas-Haux/Nord" target="_blank" rel="noopener" aria-label="View Lucas-Haux/Nord on GitHub"><svg class="ic"><use href="#i-gh"/></svg><span>GitHub</span></a>
+  </div>
+</header>
+<main>
+  <div class="hero">
+    <div class="wrap hero-body">
+      <h1 id="headline"><span>Nord</span> for Obsidian</h1>
+      <p id="intro">See the same notes in Eric Davis’s original theme and Lucas Haux’s updated fork.</p>
+    </div>
+  </div>
+  <section id="compare" class="wrap compare" aria-label="Theme comparison">
+    <div class="bar">
+      <div id="tabs" class="tabs" role="tablist" aria-label="Compare theme elements"></div>
+      <div class="mode">
+        <label class="selectbox" for="mode"><svg class="ic" id="mode-icon"><use href="#i-book"/></svg><span id="mode-label">Reading view</span><svg class="ic chevron"><use href="#i-down"/></svg><select id="mode" aria-label="Obsidian view"></select></label>
+      </div>
+    </div>
+    <div id="compare-body" role="tabpanel">
+      <div class="panes" id="panes"></div>
+      <div class="caption"><div><svg class="ic" aria-hidden="true"><use href="#i-info"/></svg><p id="summary"></p></div>
+        <button class="action" id="copysample" type="button"><svg class="ic"><use href="#i-copy"/></svg>Copy Markdown</button>
+      </div>
+    </div>
+  </section>
+  <section id="markers" class="wrap lower" aria-labelledby="all-heading">
+    <div class="section-head"><div><h2 id="all-heading">All 22 task markers</h2><p>Select a marker to copy its Markdown into your own note.</p></div>
+      <button type="button" class="action" id="copyall"><svg class="ic"><use href="#i-copy"/></svg>Copy all 22</button></div>
+    <div id="shelf"></div>
+    <p class="hint">Case matters. Use <code>[i]</code> for information, <code>[I]</code> for an idea, and lowercase <code>[l]</code> for a location.</p>
+  </section>
+  <section class="wrap lower project" id="project" aria-labelledby="project-heading">
+    <div>
+      <h2 id="project-heading">About the project</h2>
+      <p>In <a href="https://github.com/insanum/obsidian_nord/issues/69" target="_blank" rel="noopener">issue #69</a>, @lparolari pointed out that work in progress and cancelled tasks looked alike. @insanum wanted a solution that worked without Style Settings.</p>
+      <p>Lucas Haux’s fork uses Obsidian’s <code>data-task</code> attribute to choose an icon with CSS. The clock and ban symbol work without plugins. The Tasks plugin still controls its own status cycle and queries.</p>
+      <button class="action" id="share" type="button"><svg class="ic"><use href="#i-link"/></svg>Copy issue comparison link</button>
+    </div>
+    <div class="sources">
+      <h3>Comparison sources</h3>
+      <a href="https://github.com/insanum/obsidian_nord/tree/f40209f976fab19ae7590018591fd5311e6af7f4" target="_blank" rel="noopener"><svg class="ic"><use href="#i-gh"/></svg>insanum/obsidian_nord <span>0.2.0</span></a>
+      <a href="https://github.com/Lucas-Haux/Nord" target="_blank" rel="noopener"><svg class="ic"><use href="#i-gh"/></svg>Lucas-Haux/Nord <span>Fork</span></a>
+      <p>The “After” panels show Nord 2.3.1. Both themes use the same sample notes.</p>
+      <p>Captured in Obsidian 1.15.1 for Linux in dark mode. The query examples use Tasks 8.7.0.</p>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap end"><span><img src="mark.svg" width="26" height="22" alt="">Nord for Obsidian</span><a href="https://www.nordtheme.com/docs/colors-and-palettes/" target="_blank" rel="noopener">Nord palette</a><a href="https://github.com/insanum/obsidian_nord/issues/69" target="_blank" rel="noopener">Issue #69</a></div></footer>
+<dialog id="enlarge" aria-labelledby="dialog-title"><div class="dialog-title"><h2 id="dialog-title"></h2><button type="button" id="close" class="tool" aria-label="Close enlarged comparison"><svg class="ic"><use href="#i-close"/></svg></button></div><div id="detail"></div></dialog>
+<div class="toast" role="status" aria-live="polite" id="toast"></div>
+<noscript><section class="wrap"><h2>Task states in Nord</h2><p>Enable JavaScript to explore the side-by-side views. In the updated fork, a clock marks a task in progress, and a ban symbol marks a cancelled task.</p></section></noscript>
+</body>
+</html>

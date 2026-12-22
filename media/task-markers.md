@@ -1,0 +1,22 @@
+- [ ] Open
+- [/] In progress
+- [x] Done
+- [-] Cancelled
+- [>] Deferred
+- [?] Question
+- [!] Important
+- [<] Scheduled
+- [*] Starred
+- ["] Quote
+- [l] Location
+- [b] Bookmark
+- [i] Information
+- [S] Savings
+- [I] Idea
+- [p] Pros
+- [c] Cons
+- [f] Fire
+- [k] Key
+- [w] Win
+- [u] Up
+- [d] Down
