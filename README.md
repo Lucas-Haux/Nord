@@ -1,10 +1,12 @@
 # Nord for Obsidian
 
-A dark [Nord](https://www.nordtheme.com/) theme for [Obsidian](https://obsidian.md), based on [Eric Davis’s Obsidian Nord](https://github.com/insanum/obsidian_nord). Nord keeps your text and monospace fonts, gives each heading level its own color, and marks missing links with a dashed underline.
+A dark [Nord](https://www.nordtheme.com/) theme for [Obsidian](https://obsidian.md), based on [Eric Davis’s Obsidian Nord](https://github.com/insanum/obsidian_nord). The sidebars and tab bar use a lighter shade of Polar Night, while the active tab matches the darker note background.
+
+Nord keeps your text and monospace fonts, gives each heading level its own color, and marks missing links with a dashed underline.
 
 [Compare the two themes](https://lucas-haux.github.io/Nord/) · [Explore all 22 task markers](https://lucas-haux.github.io/Nord/#markers)
 
-![Nord in Obsidian with the file explorer, a trail map note, three task states and a tip](dark1.png)
+![Nord in Obsidian with the dark Trail map note between the lighter file explorer and outline](dark1.png)
 
 ## What's new in 2.3.1
 

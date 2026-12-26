@@ -218,10 +218,11 @@ body {
   --dataview-value: var(--text-faint);
   --dataview-value-background: rgba(var(--red_x), 0.3);
 
-  /* Workspace, tabs, navigation, menus and settings. */
-  --nord-panel: #272d38;
-  --nord-active-fill: #354758;
+  /* Nord 1 frames the darker Nord 0 editor and active tab. */
+  --nord-panel: var(--dark1);
+  --nord-active-fill: color-mix(in srgb, var(--light2) 7.5%, var(--nord-panel));
   --nord-active-text: var(--nord-ice-text);
+  --nord-panel-red: #f3afb5;
   --background-secondary: var(--nord-panel);
   --background-modifier-border-focus: var(--frost1);
   --background-modifier-border-hover: var(--dark3);
@@ -266,7 +267,7 @@ body {
   --prompt-background: var(--nord-panel);
   --prompt-border-color: var(--dark3);
   --suggestion-background: var(--nord-panel);
-  --search-clear-button-color: var(--nord-red-text);
+  --search-clear-button-color: var(--nord-panel-red);
 
   --modal-sidebar-background: var(--nord-panel);
   --setting-group-heading-color: var(--nord-active-text);
@@ -517,7 +518,7 @@ td {
 
 /* Keep destructive actions red even while selected. */
 :where(.theme-dark) .menu {
-  --text-error: var(--nord-red-text);
+  --text-error: var(--nord-panel-red);
   --text-muted: var(--light0);
   --text-faint: var(--nord-slate-text);
 }
@@ -532,12 +533,12 @@ td {
 }
 
 :where(.theme-dark) .menu-item.is-warning:not(.is-disabled).selected {
-  color: #f3afb5;
+  color: var(--nord-panel-red);
   background-color: rgba(var(--red_x), 0.16);
 }
 
 :where(.theme-dark) .suggestion-highlight {
-  color: var(--nord-red-text);
+  color: var(--nord-panel-red);
 }
 
 :where(.theme-dark) .suggestion-item.is-selected .suggestion-highlight {
